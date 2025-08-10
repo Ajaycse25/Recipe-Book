@@ -13,7 +13,6 @@ export const fetchRecipes = async () => {
   return res.data.recipes;
 };
 
-// Fetch recipe details
 export const fetchRecipeDetails = async (id) => {
   const res = await axios.get(`${BASE_URL}/${id}/information`, {
     params: { apiKey: API_KEY },
@@ -21,7 +20,6 @@ export const fetchRecipeDetails = async (id) => {
   return res.data;
 };
 
-// Search recipes by name or ingredient
 export const searchRecipes = async (query) => {
   const res = await axios.get(`${BASE_URL}/complexSearch`, {
     params: {
